@@ -46,5 +46,5 @@ app.get("/clisoap2", (req, res) => {
 });
 
 app.listen(3001, ()=>{
-    console.log("Servidor en http://localhost:3001/clisoap2?n=2005");
+    console.log("Servidor en http://localhost:3000/clisoap2?n=2005");
 });
