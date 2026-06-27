@@ -1,0 +1,15 @@
+{
+  "version": 2,
+  "dgSpecHash": "R97vC0j3GrE=",
+  "success": true,
+  "projectFilePath": "C:\\Producto2-DWI\\Net10\\Net10.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\arehp\\.nuget\\packages\\microsoft.aspnetcore.openapi\\10.0.3\\microsoft.aspnetcore.openapi.10.0.3.nupkg.sha512",
+    "C:\\Users\\arehp\\.nuget\\packages\\microsoft.openapi\\2.0.0\\microsoft.openapi.2.0.0.nupkg.sha512",
+    "C:\\Users\\arehp\\.nuget\\packages\\soapcore\\1.2.1.14\\soapcore.1.2.1.14.nupkg.sha512",
+    "C:\\Users\\arehp\\.nuget\\packages\\system.codedom\\9.0.2\\system.codedom.9.0.2.nupkg.sha512",
+    "C:\\Users\\arehp\\.nuget\\packages\\system.servicemodel.http\\8.1.1\\system.servicemodel.http.8.1.1.nupkg.sha512",
+    "C:\\Users\\arehp\\.nuget\\packages\\system.servicemodel.primitives\\8.1.1\\system.servicemodel.primitives.8.1.1.nupkg.sha512"
+  ],
+  "logs": []
+}
