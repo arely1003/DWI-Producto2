@@ -1,22 +1,21 @@
 package com.arely.java;
 
-import com.arely.soap.NumberConversion;
-import com.arely.soap.NumberConversionSoapType;
-import org.springframework.web.bind.annotation.*;
+import com.arely.java.service.SoapService;
 
-import java.math.BigInteger;
+import org.springframework.beans.factory.annotation.Autowired;
+import org.springframework.web.bind.annotation.*;
 
 @RestController
 public class Clisoap1Controller {
 
+    @Autowired
+    private SoapService soapService;
+
     @GetMapping("/clisoap1")
-    public String convertir(@RequestParam(defaultValue = "2005") long n) {
+    public String convertir(
+            @RequestParam(defaultValue = "2005") long n) {
 
-        NumberConversion servicio = new NumberConversion();
-
-        NumberConversionSoapType soap = servicio.getNumberConversionSoap();
-
-        return soap.numberToWords(BigInteger.valueOf(n));
+        return soapService.convertir(n);
 
     }
 
