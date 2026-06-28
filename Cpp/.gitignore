@@ -1,0 +1,21 @@
+# Carpetas de build (CMake)
+build/
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+
+# Ejecutables generados
+*.exe
+*.dll
+*.out
+
+# Archivos temporales de compilación
+*.o
+*.obj
+
+# Visual Studio / VS Code
+.vs/
+.vscode/
+
+# Logs
+*.log
